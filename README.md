@@ -106,7 +106,10 @@ Add the required dimensions and save the drawing.
 ## OUTPUT:
 <img width="572" height="642" alt="WhatsApp Image 2026-11-29 at 18 04 15" src="https://github.com/user-attachments/assets/4ca8f2f4-b342-401d-b580-3812fa4ad425" />
 
-<img width="947" height="670" alt="WhatsApp Image 2026-11-29 at 17 43 59" src="https://github.com/user-attachments/assets/f94eacff-a9fc-48d3-ae65-54343e2680ff" />
+<img width="947" height="670" alt="image" src="https://github.com/user-attachments/assets/a1bae00b-7a77-4562-9bf0-c3f7bffc086b" />
+
+
+
 
 ## RESULT:
 Thus, the cut section for solid model is created.
